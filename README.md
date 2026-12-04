@@ -33,7 +33,7 @@ Total: **16,309** lines of code across **66** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.0` (2026-11-24)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **16,309** lines of code across **66** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 90 · **Open issues**: 48 · **Commits**: 525
+- **Releases**: 40 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 90 · **Open issues**: 48 · **Commits**: 530
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-04 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-06 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-08 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-13 | 14 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-04 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 14 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for deepl-python lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:32:42Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:32:51Z._
