@@ -14,11 +14,11 @@ x install deepl-python
 
 ## Code insight
 
-Total: **16,718** lines of code across **66** files in the top 5 languages.
+Total: **18,401** lines of code across **68** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 16,630 | 354 | 2,875 | 61 |
+| Python | 18,313 | 371 | 3,120 | 63 |
 | Toml | 74 | 6 | 16 | 2 |
 | Yaml | 11 | 0 | 0 | 1 |
 | Ini | 2 | 0 | 0 | 1 |
@@ -33,26 +33,26 @@ Total: **16,718** lines of code across **66** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.1` (2026-12-07)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 1,340 · **Forks**: 91 · **Open issues**: 138 · **Contributors**: 18
+- **Stars**: 1,340 · **Forks**: 91 · **Open issues**: 142 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 90 · **Open issues**: 48 · **Commits**: 534
+- **Releases**: 41 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 90 · **Open issues**: 52 · **Commits**: 538
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for deepl-python lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:40:49Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:43:47Z._
