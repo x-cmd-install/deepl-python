@@ -37,7 +37,7 @@ Total: **18,614** lines of code across **68** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,340 · **Forks**: 92 · **Open issues**: 143 · **Contributors**: 19
+- **Stars**: 1,341 · **Forks**: 92 · **Open issues**: 143 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **18,614** lines of code across **68** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for deepl-python lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:14Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:57Z._
